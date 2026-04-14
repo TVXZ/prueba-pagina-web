@@ -4,3 +4,9 @@ main {
     gap: 20px;
     justify-items: center; 
 }
+header, main, footer {
+    border: 2px solid #000000;
+    margin-bottom: 10px;
+    padding: 20px;
+    border-radius: 8px;
+}
